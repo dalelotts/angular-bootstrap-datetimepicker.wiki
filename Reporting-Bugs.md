@@ -22,4 +22,6 @@ If this is true, please move on to the appropriate issue tracker. Please enter o
 
 [Issue tracker »](https://github.com/dalelotts/angular-bootstrap-datetimepicker/issues)
 
-It is a good idea to search through the existing issues to see if someone has already reported your bug. If so, vote with a 👍 reaction on the topmost description of the issue (help) and press the Subscribe button to receive updates when progress is made.
+It is a good idea to search through the existing issues to see if someone has already reported your bug. If so, vote with a 👍 reaction on the topmost description of the issue [(learn how)](https://github.com/blog/2119-add-reactions-to-pull-requests-issues-and-comments) and press the Subscribe button to receive updates when progress is made.
+
+Comments like "+1" or "when will this be done?" will be ignored. Only 👍 reactions on the topmost description will be counted.
