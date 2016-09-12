@@ -9,6 +9,6 @@ For more info on this technique, read [Reduced Test Cases](https://css-tricks.co
 
 ##Step 2: Post a public demonstration of the bug
 
-Use a service like JSBin or JSFiddle to demonstrate the bug online. Enter your JS, CSS, HTML, and JSON and wire up all the relevant dependencies (jQuery, Moment, etc). 
+Use a service like [JSBin](http://jsbin.com/?html,js,output), [JSFiddle](https://jsfiddle.net/), or [plnkr](https://plnkr.co/edit/) to demonstrate the bug online. Enter your JS, CSS, HTML, and JSON and wire up all the relevant dependencies (Angular, Moment, angular-bootstrap-datetimepicker, etc). 
 
 Instructions: Create a new bin, make your changes, select `file` -> `save snapshop`, click `Share` at the top, then get the Link.
